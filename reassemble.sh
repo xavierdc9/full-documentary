@@ -3,10 +3,10 @@
 # Each part is also watchable on its own
 
 # Create concat list
-for f in full_documentary_part_*.mp4; do
+for f in History_Of_Africa_part_*.mp4; do
   echo "file '$f'" >> concat_list.txt
 done
 
-ffmpeg -f concat -safe 0 -i concat_list.txt -c copy full_documentary.mp4
+ffmpeg -f concat -safe 0 -i concat_list.txt -c copy History_Of_Africa.mp4
 rm concat_list.txt
-echo "Reassembled: full_documentary.mp4 ($(du -h full_documentary.mp4 | cut -f1))"
+echo "Reassembled: History_Of_Africa.mp4 ($(du -h History_Of_Africa.mp4 | cut -f1))"
