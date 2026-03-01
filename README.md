@@ -15,8 +15,8 @@ The video is split into playable segments to stay under GitHub's 100MB file limi
 Requires `ffmpeg`:
 
 ```bash
-git clone https://github.com/xavierdc9/full-documentary.git
-cd full-documentary
+git clone https://github.com/xavierdc9/History_Of_Africa.git
+cd History_Of_Africa
 chmod +x reassemble.sh
 ./reassemble.sh
 ```
